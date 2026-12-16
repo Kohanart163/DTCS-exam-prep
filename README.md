@@ -7,7 +7,7 @@ Web ôn tập cuối kì môn Điện tử công suất (EE2021) - HCMUT
 ## Tính năng chính
 
 - **100 câu LT + 100 câu BT:** Lọc theo nội dung đề cương ôn thi cuối kỳ (DC-DC & DC-AC).
-- **12 đề thi chính thức (HK152 – HK231):** Giữ nguyên đề bài gốc kèm hình ảnh trích xuất trực tiếp từ đề thi thật (`public/exam-figs/`), phân loại câu trong đề cương và ngoài đề cương.
+- **12 đề thi chính thức (HK152 – HK231):** 12 đề chính thức các năm trước kèm lời giải chi tiết
 - **Thống kê tần suất ra đề:** Phân tích các dạng bài tập và chủ đề lý thuyết có tần suất xuất hiện cao qua các năm.
 - **Đề thi thử (90 phút):** Mô phỏng 2 chế độ **Thi thật** (bấm giờ, nộp bài mới chấm) và **Luyện tập** (chấm và xem lời giải từng câu), cùng cơ chế **Kho câu làm sai** & **Bookmark**.
 - **Tự luận mẫu & Rubric chấm điểm:** Trình bày bài giải chuẩn từng bước, rubric chấm điểm và các lỗi thường bị trừ điểm.
