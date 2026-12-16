@@ -1,4 +1,4 @@
-# EE2021 — Ôn Tập & Luyện Thi Điện Tử Công Suất
+# EE2021 — Ôn Tập thi cuối kỳ Điện Tử Công Suất
 
 Web ôn tập cuối kì môn Điện tử công suất (EE2021) - HCMUT
 
