@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ôn tập &amp; Luyện thi EE2021 – Cơ sở Điện tử Công suất</title>
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('ee2021_study_state_v1');
+          if (raw) {
+            var state = JSON.parse(raw);
+            if (
+              state &&
+              (state.theme === 'dark' || state.dark === true || state.darkMode === true)
+            ) {
+              document.documentElement.classList.add('dark');
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
