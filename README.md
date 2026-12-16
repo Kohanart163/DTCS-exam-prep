@@ -2,7 +2,7 @@
 
 Web ôn tập cuối kì môn Điện tử công suất (EE2021) - HCMUT
 
-🌐 **Demo / GitHub Pages:** https://kohanart163.github.io/-i-n-t-c-ng-su-t/
+🌐 **Demo / GitHub Pages:** https://kohanart163.github.io/DTCS-exam-prep/
 
 ## Tính năng chính
 
